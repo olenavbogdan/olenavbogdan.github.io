@@ -8,4 +8,4 @@ date: 2027-01-25
 location: "Cambridge, MA"
 ---
 
-Course taught by Josh Lerner (Spring 2027).
+Course taught by Josh Lerner (Spring 2027). [Syllabus (on LinkedIn)](https://www.linkedin.com/posts/josh-lerner-aa639a220_syllabus-activity-7520592275660472321-XNUs)
