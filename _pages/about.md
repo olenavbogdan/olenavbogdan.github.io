@@ -8,7 +8,8 @@ redirect_from:
 ---
 
 I am a third-year Economics PhD student at Harvard. My interests lie in the intersection of financial economics and IO.
-{: .lede}
+
+I am also Head of Economic Research at the [Global Wealth Initiative](https://theglobalwealthinitiative.com/), which works with governments and investors on sovereign wealth funds and cross-border investment. Our latest piece, written with the World Economic Forum, is on [investing between rival powers](https://www.weforum.org/stories/geo-economics-and-politics/investing-with-rival-powers-3-part-playbook).
 
 Outside of research, I volunteer with [Twenty Paws Rescue](https://www.twentypawsrescue.com/). If you're thinking about bringing home a pet, please *adopt, don't shop*. I also volunteer with the [HBS Association of Boston](https://www.hbsab.org/).
 
