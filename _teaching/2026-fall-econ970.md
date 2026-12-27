@@ -7,12 +7,11 @@ term: "Fall 2026"
 venue: "Harvard University, Department of Economics"
 date: 2026-09-01
 location: "Cambridge, MA"
-excerpt: "[Syllabus (PDF)](/files/EC970_Syllabus_Fall2026.pdf)"
+syllabus: "/files/EC970_Syllabus_Fall2026.pdf"
+excerpt: ""
 ---
 
 Instructor for the Economics 970 sophomore tutorial on the economics of venture capital and private equity.
-
-[Syllabus (PDF)](/files/EC970_Syllabus_Fall2026.pdf)
 
 ## Topics
 

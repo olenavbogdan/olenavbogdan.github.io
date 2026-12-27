@@ -10,7 +10,7 @@ redirect_from:
 I am a third-year Economics PhD student at Harvard. My interests lie in the intersection of financial economics and IO.
 {: .lede}
 
-Outside of research, I volunteer with [Twenty Paws Rescue](https://www.twentypawsrescue.com/). If you're thinking about bringing home a dog, please *adopt, don't shop*. I also volunteer with the [HBS Association of Boston](https://www.hbsab.org/).
+Outside of research, I volunteer with [Twenty Paws Rescue](https://www.twentypawsrescue.com/). If you're thinking about bringing home a pet, please *adopt, don't shop*. I also volunteer with the [HBS Association of Boston](https://www.hbsab.org/).
 
 <div class="kse-note" markdown="1">
 I am French with Ukrainian origins. Every day, people are losing their lives due to the ongoing conflict.
