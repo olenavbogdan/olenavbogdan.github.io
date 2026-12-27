@@ -187,6 +187,32 @@ button:focus-visible {
   color: $muted;
 }
 
+/* Teaching list: details indented under each title */
+.archive .archive__item {
+  margin-bottom: 1.6em;
+}
+
+.archive .archive__item-title {
+  margin-bottom: 0.3em;
+}
+
+.archive .archive__item > :not(.archive__item-title) {
+  margin-left: 1.5rem;
+}
+
+.archive .archive__item > p,
+.archive .archive__item > .archive__item-excerpt {
+  font-size: 0.95em;
+  margin-top: 0;
+  margin-bottom: 0.3em;
+}
+
+.archive .archive__item-excerpt p {
+  font-size: 1em;
+  margin-top: 0;
+  margin-bottom: 0.3em;
+}
+
 /* KSE note on the home page: a thin blue and yellow edge, no shaded box */
 .page__content .kse-note {
   margin: 2.4em 0 0;

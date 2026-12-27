@@ -7,7 +7,7 @@ term: "Spring 2027"
 venue: "Harvard University, Department of Economics"
 date: 2027-01-25
 location: "Cambridge, MA"
-syllabus: "/files/EC1072_Syllabus_Spring2027.pdf"
+title_link: "/files/EC1072_Syllabus_Spring2027.pdf"
 excerpt: "Course taught by Josh Lerner."
 ---
 

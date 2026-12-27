@@ -30,7 +30,7 @@
       {% if post.link %}
         <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
       {% elsif post.collection == 'teaching' %}
-        {% if post.syllabus %}<a href="{{ base_path }}{{ post.syllabus }}">{{ title }}</a>{% else %}{{ title }}{% endif %}
+        {% if post.title_link %}{% if post.title_link contains "://" %}{% assign title_href = post.title_link %}{% else %}{% assign title_href = base_path | append: post.title_link %}{% endif %}<a href="{{ title_href }}">{{ title }}</a>{% else %}{{ title }}{% endif %}
       {% else %}
         <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
       {% endif %}
@@ -50,7 +50,7 @@
 
     {% assign excerpt_text = post.excerpt | strip_html | strip %}
     {% if excerpt_text != "" and site.read_more != 'enabled' %}
-    <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</p>
+    <div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</div>
     {% elsif excerpt_text != "" and site.read_more == 'enabled' %}
     <p class="archive__item-excerpt" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p></p>
     {% endif %}

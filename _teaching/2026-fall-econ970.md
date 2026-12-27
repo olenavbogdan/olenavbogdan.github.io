@@ -7,7 +7,7 @@ term: "Fall 2026"
 venue: "Harvard University, Department of Economics"
 date: 2026-09-01
 location: "Cambridge, MA"
-syllabus: "/files/EC970_Syllabus_Fall2026.pdf"
+title_link: "/files/EC970_Syllabus_Fall2026.pdf"
 excerpt: ""
 ---
 
