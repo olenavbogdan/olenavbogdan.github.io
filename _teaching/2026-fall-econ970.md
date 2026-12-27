@@ -3,13 +3,14 @@ title: "ECON 970. The Economics of Venture Capital and Private Equity: Markets, 
 collection: teaching
 type: "Sophomore tutorial"
 permalink: /teaching/2026-fall-econ970
+term: "Fall 2026"
 venue: "Harvard University, Department of Economics"
 date: 2026-09-01
 location: "Cambridge, MA"
 excerpt: "[Syllabus (PDF)](/files/EC970_Syllabus_Fall2026.pdf)"
 ---
 
-Instructor for the Economics 970 sophomore tutorial on the economics of venture capital and private equity (Fall 2026).
+Instructor for the Economics 970 sophomore tutorial on the economics of venture capital and private equity.
 
 [Syllabus (PDF)](/files/EC970_Syllabus_Fall2026.pdf)
 
